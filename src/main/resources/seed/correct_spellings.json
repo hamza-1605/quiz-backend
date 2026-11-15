@@ -485,6 +485,88 @@
       ]
     },
     {
+      "questionText": "Choose the correctly spelled word.",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The correct spelling is 'idiosyncrasy', meaning a distinctive or unusual personal characteristic.",
+      "options": [
+        { "text": "Idiosyncrasy", "correct": true },
+        { "text": "Idiosincracy", "correct": false },
+        { "text": "Idiosyncracy", "correct": false },
+        { "text": "Idiosincrasy", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Choose the correctly spelled word.",
+      "type": "MULTIPLE_CHOICE",
+      "options": [
+        { "text": "Mischevious", "correct": false },
+        { "text": "Mischievious", "correct": false },
+        { "text": "Mischievous", "correct": true },
+        { "text": "Mischivous", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Choose the correctly spelled word.",
+      "type": "MULTIPLE_CHOICE",
+      "options": [
+        { "text": "Indispensible", "correct": false },
+        { "text": "Indispensable", "correct": true },
+        { "text": "Indispencable", "correct": false },
+        { "text": "Indispensabel", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Choose the correctly spelled word.",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "'Connoisseur' refers to a person with expert knowledge or refined taste.",
+      "options": [
+        { "text": "Connoisseur", "correct": true },
+        { "text": "Connoiseur", "correct": false },
+        { "text": "Connoisieur", "correct": false },
+        { "text": "Connesseur", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Choose the correctly spelled word.",
+      "type": "MULTIPLE_CHOICE",
+      "options": [
+        { "text": "Liason", "correct": false },
+        { "text": "Liaison", "correct": true },
+        { "text": "Liaision", "correct": false },
+        { "text": "Liaisson", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Choose the correctly spelled word.",
+      "type": "MULTIPLE_CHOICE",
+      "options": [
+        { "text": "Milennium", "correct": false },
+        { "text": "Millenium", "correct": false },
+        { "text": "Millennium", "correct": true },
+        { "text": "Milenium", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Choose the correctly spelled word.",
+      "type": "MULTIPLE_CHOICE",
+      "options": [
+        { "text": "Pharoah", "correct": false },
+        { "text": "Pharaoh", "correct": true },
+        { "text": "Pharao", "correct": false },
+        { "text": "Faraoh", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Choose the correctly spelled word.",
+      "type": "MULTIPLE_CHOICE",
+      "options": [
+        { "text": "Narcissist", "correct": true },
+        { "text": "Narcisist", "correct": false },
+        { "text": "Narsissist", "correct": false },
+        { "text": "Narsisist", "correct": false }
+      ]
+    },
+    {
       "questionText": "The word 'Pneumonia' is spelled correctly.",
       "type": "TRUE_FALSE",
       "options": [
@@ -559,6 +641,7 @@
     {
       "questionText": "The correct spelling is 'Handkercheif'.",
       "type": "TRUE_FALSE",
+      "explanation" : "It is spelled as Handkerchief.",
       "options": [
         {
           "text": "True",
@@ -587,6 +670,7 @@
     {
       "questionText": "The correct spelling is 'wich'.",
       "type": "TRUE_FALSE",
+      "explanation" : "It is spelled as Witch.",
       "options": [
         {
           "text": "True",
@@ -615,6 +699,7 @@
     {
       "questionText": "The correct spelling is 'arguement'.",
       "type": "TRUE_FALSE",
+      "explanation" : "It is spelled as Argument.",
       "options": [
         {
           "text": "True",

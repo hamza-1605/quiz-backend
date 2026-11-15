@@ -1,0 +1,443 @@
+{
+    "category" : {
+        "name" : "Logic",
+        "color" : "#27AEAE" 
+    },
+    "questions": [
+        {
+            "questionText": "Find the next number in the sequence: 3, 8, 15, 24, 35, ...",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "The differences are 5, 7, 9 and 11. The next difference is 13, so 35 + 13 = 48.",
+            "options": [
+                { "text": "46", "correct": false },
+                { "text": "48", "correct": true },
+                { "text": "50", "correct": false },
+                { "text": "52", "correct": false }
+            ]
+            },
+            {
+            "questionText": "A clock shows 6:00. What is the angle between its hour and minute hands?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "At 6:00, the minute hand is at 6 & the hour hand is 12, forming a straight line; which equals to 180°.",
+            "options": [
+                { "text": "30°", "correct": false },
+                { "text": "45°", "correct": false },
+                { "text": "90°", "correct": false},
+                { "text": "180°", "correct": true }
+            ]
+            },
+            {
+            "questionText": "If all Bloops are Razzies and all Razzies are Lazzies, which statement must be true?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "If every Bloop belongs to the group of Razzies, and every Razzy belongs to the group of Lazzies, then every Bloop must also be a Lazzy.",
+            "options": [
+                { "text": "All Lazzies are Bloops.", "correct": false },
+                { "text": "All Bloops are Lazzies.", "correct": true },
+                { "text": "No Bloops are Lazzies.", "correct": false },
+                { "text": "Some Razzies are not Lazzies.", "correct": false }
+            ]
+            },
+            {
+            "questionText": "A farmer has 17 sheep. All but 9 run away. How many sheep remain?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "'All but 9' means every sheep except 9 ran away, so 9 remain.",
+            "options": [
+                { "text": "8", "correct": false },
+                { "text": "9", "correct": true },
+                { "text": "17", "correct": false },
+                { "text": "0", "correct": false }
+            ]
+            },
+            {
+            "questionText": "If yesterday was two days before Thursday, what day is today?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "Two days before Thursday is Tuesday. If yesterday was Tuesday, today is Wednesday.",
+            "options": [
+                { "text": "Tuesday", "correct": false },
+                { "text": "Wednesday", "correct": true },
+                { "text": "Thursday", "correct": false },
+                { "text": "Friday", "correct": false }
+            ]
+            },
+            {
+            "questionText": "A number is multiplied by 3, then 6 is added. The result is 30. What was the original number?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "Let the number be x. Then 3x + 6 = 30, so 3x = 24 and x = 8.",
+            "options": [
+                { "text": "6", "correct": false },
+                { "text": "8", "correct": true },
+                { "text": "10", "correct": false },
+                { "text": "12", "correct": false }
+            ]
+            },
+            {
+            "questionText": "Which number does not belong in the group: 16, 25, 36, 49, 64, 80?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "16, 25, 36, 49 and 64 are perfect squares. 80 is not a perfect square.",
+            "options": [
+                { "text": "25", "correct": false },
+                { "text": "49", "correct": false },
+                { "text": "80", "correct": true },
+                { "text": "64", "correct": false }
+            ]
+            },
+            {
+            "questionText": "A is taller than B. C is taller than A. D is shorter than B. Who is the tallest?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "The information gives the order C > A > B > D, so C is the tallest.",
+            "options": [
+                { "text": "A", "correct": false },
+                { "text": "B", "correct": false },
+                { "text": "C", "correct": true },
+                { "text": "D", "correct": false }
+            ]
+            },
+            {
+            "questionText": "If the letters of the word 'LOGIC' are arranged alphabetically, which letter will be in the middle?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "The alphabetical order is C, G, I, L, O. The middle letter is I.",
+            "options": [
+                { "text": "G", "correct": false },
+                { "text": "I", "correct": true },
+                { "text": "L", "correct": false },
+                { "text": "O", "correct": false }
+            ]
+            },
+            {
+            "questionText": "A man walks 5 km north, then 3 km east, then 5 km south. How far is he from his starting point?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "The 5 km north and 5 km south movements cancel each other. He is 3 km east of the starting point.",
+            "options": [
+                { "text": "2 km", "correct": false },
+                { "text": "3 km", "correct": true },
+                { "text": "5 km", "correct": false },
+                { "text": "8 km", "correct": false }
+            ]
+            },
+            {
+            "questionText": "Complete the analogy: Bird is to Nest as Bee is to ____.",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "A bird lives in a nest, while a bee lives in a hive.",
+            "options": [
+                { "text": "Web", "correct": false },
+                { "text": "Hive", "correct": true },
+                { "text": "Burrow", "correct": false },
+                { "text": "Den", "correct": false }
+            ]
+            },
+            {
+            "questionText": "If 5 machines make 5 products in 5 minutes, how long would 100 machines take to make 100 products at the same rate?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "Each machine makes one product in 5 minutes. Therefore, 100 machines can make 100 products simultaneously in 5 minutes.",
+            "options": [
+                { "text": "10 minute", "correct": false },
+                { "text": "5 minutes", "correct": true },
+                { "text": "50 minutes", "correct": false },
+                { "text": "100 minutes", "correct": false }
+            ]
+            },
+            {
+            "questionText": "A box contains 3 red balls and 2 blue balls. What is the minimum number of balls you must pick without looking to guarantee that you have two balls of the same colour?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "There are only two colours. In the worst case, the first two balls are different; the third must match one of them.",
+            "options": [
+                { "text": "2", "correct": false },
+                { "text": "3", "correct": true },
+                { "text": "4", "correct": false },
+                { "text": "5", "correct": false }
+            ]
+            },
+            {
+            "questionText": "If 8 people each shake hands with every other person exactly once, how many handshakes occur?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "Each handshake is a unique pair. The total is 8 × 7 ÷ 2 = 28.",
+            "options": [
+                { "text": "21", "correct": false },
+                { "text": "24", "correct": false },
+                { "text": "28", "correct": true },
+                { "text": "56", "correct": false }
+            ]
+            },
+            {
+            "questionText": "Currently, a father is 4 times as old as his son. In 20 years, he will be twice as old as his son. How old is the son now?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "Let the son's age be x. The father's age is 4x. In 20 years: 4x + 20 = 2(x + 20). Solving gives x = 10.",
+            "options": [
+                { "text": "5 years", "correct": false },
+                { "text": "10 years", "correct": true },
+                { "text": "15 years", "correct": false },
+                { "text": "20 years", "correct": false }
+            ]
+            },
+            {
+            "questionText": "Which number should replace the question mark? 2, 6, 18, 54, ?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "Each number is multiplied by 3 to get the next number. Therefore, 54 × 3 = 162.",
+            "options": [
+                { "text": "108", "correct": false },
+                { "text": "144", "correct": false },
+                { "text": "162", "correct": true },
+                { "text": "216", "correct": false }
+            ]
+            },
+            {
+            "questionText": "If 'CAT' is coded as 'DBU' by shifting each letter one position forward in the alphabet, how is 'DOG' coded?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "D becomes E, O becomes P, and G becomes H. Therefore, DOG becomes EPH.",
+            "options": [
+                { "text": "EPH", "correct": true },
+                { "text": "EOG", "correct": false },
+                { "text": "FPH", "correct": false },
+                { "text": "DPH", "correct": false }
+            ]
+            },
+            {
+            "questionText": "A train 120 metres long passes a pole in 6 seconds. What is its speed?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "Speed = distance ÷ time = 120 ÷ 6 = 20 metres per second.",
+            "options": [
+                { "text": "15 m/s", "correct": false },
+                { "text": "18 m/s", "correct": false },
+                { "text": "20 m/s", "correct": true },
+                { "text": "24 m/s", "correct": false }
+            ]
+            },
+            {
+            "questionText": "If some books are novels and all novels are fiction, which conclusion must be true?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "Since some books are novels and every novel is fiction, those books must be fiction.",
+            "options": [
+                { "text": "All books are fiction.", "correct": false },
+                { "text": "Some books are fiction.", "correct": true },
+                { "text": "No books are fiction.", "correct": false },
+                { "text": "All fiction is novels.", "correct": false }
+            ]
+            },
+            {
+            "questionText": "A person faces west, turns 90 degrees clockwise, and then 180 degrees anticlockwise. Which direction is the person facing now?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "Facing west, a 90-degree clockwise turn points north. A further 180-degree anticlockwise turn points south.",
+            "options": [
+                { "text": "North", "correct": false },
+                { "text": "South", "correct": true },
+                { "text": "East", "correct": false },
+                { "text": "West", "correct": false }
+            ]
+            },
+            {
+            "questionText": "What is the next letter in the sequence: A, C, F, J, O, ...?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "The letter positions increase by 2, 3, 4 and 5. The next increase is 6, so O (15) + 6 = U (21).",
+            "options": [
+                { "text": "T", "correct": false },
+                { "text": "U", "correct": true },
+                { "text": "V", "correct": false },
+                { "text": "W", "correct": false }
+            ]
+            },
+            {
+            "questionText": "In a race, you overtake the person in second place. What position are you now in?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "When you pass the person in second place, you take their position. You are now second, not first.",
+            "options": [
+                { "text": "First", "correct": false },
+                { "text": "Second", "correct": true },
+                { "text": "Third", "correct": false },
+                { "text": "Fourth", "correct": false }
+            ]
+            },
+            {
+            "questionText": "A bag contains 5 black socks and 5 white socks. What is the minimum number of socks you must take (without looking) to guarantee a matching pair?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "With only two colours, the first two socks could be different. The third sock must match one of those colours.",
+            "options": [
+                { "text": "2", "correct": false },
+                { "text": "3", "correct": true },
+                { "text": "4", "correct": false },
+                { "text": "5", "correct": false }
+            ]
+            },
+            {
+            "questionText": "Which of the following is the odd one out: Triangle, Square, Pentagon, Cube?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "Triangle, square and pentagon are two-dimensional polygons. A cube is a three-dimensional solid.",
+            "options": [
+                { "text": "Triangle", "correct": false },
+                { "text": "Square", "correct": false },
+                { "text": "Pentagon", "correct": false },
+                { "text": "Cube", "correct": true }
+            ]
+            },
+            {
+            "questionText": "A father has three daughters. Each daughter has one brother. How many children does the father have?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "All three daughters share the same brother, so the father has four children in total.",
+            "options": [
+                { "text": "3", "correct": false },
+                { "text": "4", "correct": true },
+                { "text": "6", "correct": false },
+                { "text": "7", "correct": false }
+            ]
+            },
+            {
+            "questionText": "A person is 7th from the left and 9th from the right in a row. How many people are in the row?",
+            "type": "MULTIPLE_CHOICE",
+            "explanation": "The person's position is counted from both ends, so the total is 7 + 9 − 1 = 15.",
+            "options": [
+                { "text": "14", "correct": false },
+                { "text": "15", "correct": true },
+                { "text": "16", "correct": false },
+                { "text": "17", "correct": false }
+            ]
+            },
+            {
+            "questionText": "If all squares are rectangles, then every rectangle must also be a square.",
+            "type": "TRUE_FALSE",
+            "explanation": "Every square is a rectangle, but rectangles can have unequal adjacent sides and therefore need not be squares.",
+            "options": [
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
+            ]
+            },
+            {
+            "questionText": "The sum of three consecutive integers is always divisible by 3.",
+            "type": "TRUE_FALSE",
+            "explanation": "For three consecutive integers n, n+1 and n+2, the sum is 3n+3, which is divisible by 3.",
+            "options": [
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
+            ]
+            },
+            {
+            "questionText": "If a statement is true, its logical negation must be false.",
+            "type": "TRUE_FALSE",
+            "explanation": "In classical logic, a statement and its negation have opposite truth values.",
+            "options": [
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
+            ]
+            },
+            {
+            "questionText": "In a standard deck of 52 cards, drawing one card guarantees that it will be either red or black.",
+            "type": "TRUE_FALSE",
+            "explanation": "A standard deck contains only red and black suits, so every card belongs to one of these two colours.",
+            "options": [
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
+            ]
+            },
+            {
+            "questionText": "If two people each tell the truth half the time, their statements must always agree.",
+            "type": "TRUE_FALSE",
+            "explanation": "The frequency with which people tell the truth does not guarantee that their statements will agree on any particular matter.",
+            "options": [
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
+            ]
+            },
+            {
+            "questionText": "The product of two negative numbers is positive.",
+            "type": "TRUE_FALSE",
+            "explanation": "Multiplying two negative numbers gives a positive result, for example (-3) × (-4) = 12.",
+            "options": [
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
+            ]
+            },
+            {
+                "questionText": "A three-digit security code has three different digits. The hundreds digit is twice the units digit, the tens digit is one greater than the units digit, and the sum of all three digits is 13. What is the code?",
+                "type": "MULTIPLE_CHOICE",
+                "explanation": "Let the units digit be x. The hundreds digit is 2x and the tens digit is x + 1. Therefore, 2x + (x + 1) + x = 13, giving x = 3. The digits are 6, 4, and 3.",
+                "options": [
+                { "text": "643", "correct": true },
+                { "text": "634", "correct": false },
+                { "text": "463", "correct": false },
+                { "text": "653", "correct": false }
+                ]
+            },
+            {
+                "questionText": "If today is Friday, what day of the week will it be 45 days from today?",
+                "type": "MULTIPLE_CHOICE",
+                "explanation": "A week has 7 days. Dividing 45 by 7 leaves a remainder of 3. Three days after Friday is Monday.",
+                "options": [
+                { "text": "Sunday", "correct": false },
+                { "text": "Monday", "correct": true },
+                { "text": "Tuesday", "correct": false },
+                { "text": "Wednesday", "correct": false }
+                ]
+            },
+            {
+                "questionText": "Abdul Wahab, Shehrooz, and Hamza each own a different pet: a cat, a chicken, and a parrot. Abdul Wahab does not own the cat or the dog. Shehrooz does not own the cat. Which pet does Hamza own?",
+                "type": "MULTIPLE_CHOICE",
+                "explanation": "Abdul Wahab must own the parrot. Shehrooz cannot own the cat, so he owns the chicken. The remaining pet, the cat, belongs to Hamza.",
+                "options": [
+                { "text": "Cat", "correct": true },
+                { "text": "Chicken", "correct": false },
+                { "text": "Parrot", "correct": false },
+                { "text": "Cannot be determined", "correct": false }
+                ]
+            },
+            {
+                "questionText": "Three employees: Ibbad, Abubakar, and Umar have different roles: Manager, Designer, and Developer. Ibbad is not the Manager. Abubakar is neither the Designer nor the Developer. What is Umar's role?",
+                "type": "MULTIPLE_CHOICE",
+                "explanation": "Abubakar must be the Manager. Ibbad cannot be the Manager, so he must be the Designer or Developer. Umar takes whichever role Ibbad does not, so his role cannot be uniquely determined from the clues.",
+                "options": [
+                { "text": "Manager", "correct": false },
+                { "text": "Designer", "correct": false },
+                { "text": "Developer", "correct": false },
+                { "text": "Cannot be determined", "correct": true }
+                ]
+            },
+            {
+                "questionText": "A class has 30 students. Every student studies Mathematics or Science, or both. If 18 study Mathematics and 20 study Science, how many study both subjects?",
+                "type": "MULTIPLE_CHOICE",
+                "explanation": "The number studying both is 18 + 20 = 38. Now subtract the total strength: 38 - 30 = 8. The overlap must be subtracted once because those students were counted in both groups.",
+                "options": [
+                { "text": "6", "correct": false },
+                { "text": "8", "correct": true },
+                { "text": "10", "correct": false },
+                { "text": "12", "correct": false }
+                ]
+            },
+            {
+                "questionText": "A delivery driver must visit four locations: P, Q, R, and S. P must be visited before Q. R must be visited after Q. S must be visited before P. Which location must be visited first?",
+                "type": "MULTIPLE_CHOICE",
+                "explanation": "The conditions establish the order S before P, P before Q, and Q before R. Therefore, S must be visited first.",
+                "options": [
+                { "text": "P", "correct": false },
+                { "text": "Q", "correct": false },
+                { "text": "R", "correct": false },
+                { "text": "S", "correct": true }
+                ]
+            },
+            {
+                "questionText": "If A = TRUE and B = FALSE, what is the output of A AND (NOT B)?",
+                "type": "TRUE_FALSE",
+                "explanation": "[NOT B] changes FALSE to TRUE. Therefore, TRUE AND TRUE evaluates to TRUE.",
+                "options": [
+                    { "text": "True", "correct": true },
+                    { "text": "False", "correct": false }
+                ]
+            },
+            {
+                "questionText": "Which Boolean expression is equivalent to NOT (A AND B)?",
+                "type": "MULTIPLE_CHOICE",
+                "explanation": "By De Morgan's law, NOT (A AND B) is equivalent to (NOT A) OR (NOT B).",
+                "options": [
+                { "text": "(NOT A) AND (NOT B)", "correct": false },
+                { "text": "(NOT A) OR (NOT B)", "correct": true },
+                { "text": "A OR B", "correct": false },
+                { "text": "A AND (NOT B)", "correct": false }
+                ]
+            },
+            {
+                "questionText": "What is the output of the following expression when A = TRUE, B = TRUE, and C = TRUE?\\n\\n(A OR B) AND (NOT C)",
+                "type": "TRUE_FALSE",
+                "explanation": "A AND B evaluates to TRUE. NOT C evaluates to FALSE. TRUE AND FALSE gives FALSE.",
+                "options": [
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
+                ]
+            }
+    ]
+}

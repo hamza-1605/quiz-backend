@@ -122,7 +122,7 @@
     {
       "questionText": "What does LCD stands for?",
       "type": "MULTIPLE_CHOICE",
-      "explanation": "LCD.",
+      "explanation": "LCD stands for Liquid Crystal Display.",
       "options": [
         {
           "text": "Liquid Crystal Display",
@@ -145,7 +145,7 @@
     {
       "questionText": "What does LED stands for?",
       "type": "MULTIPLE_CHOICE",
-      "explanation": "LCD.",
+      "explanation": "LED stands for Light Emitting Diode.",
       "options": [
         {
           "text": "Light Emitting Diode",
@@ -485,6 +485,28 @@
           "text": "4",
           "correct": false
         }
+      ]
+    },
+    {
+      "questionText": "Which instrument is used to measure atmospheric pressure?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "A barometer measures atmospheric pressure and is used in weather forecasting.",
+      "options": [
+        { "text": "Hygrometer", "correct": false },
+        { "text": "Anemometer", "correct": false },
+        { "text": "Barometer", "correct": true },
+        { "text": "Altimeter", "correct": false }
+      ]
+    },
+    {
+      "questionText": "What is the main purpose of the ozone layer in Earth's stratosphere?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The ozone layer absorbs much of the Sun's harmful ultraviolet radiation, especially UV-B and UV-C.",
+      "options": [
+        { "text": "To generate oxygen for the atmosphere", "correct": false },
+        { "text": "To absorb harmful ultraviolet radiation", "correct": true },
+        { "text": "To regulate ocean tides", "correct": false },
+        { "text": "To reflect all visible sunlight", "correct": false }
       ]
     },
     {

@@ -465,6 +465,61 @@
       ]
     },
     {
+      "questionText": "Which planet has the most extreme axial tilt, rotating almost on its side?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Uranus has an axial tilt of approximately 98 degrees, making it appear to rotate on its side.",
+      "options": [
+        { "text": "Neptune", "correct": false },
+        { "text": "Uranus", "correct": true },
+        { "text": "Saturn", "correct": false },
+        { "text": "Venus", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which planet has the shortest day, completing one rotation in approximately 10 hours?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Jupiter rotates once in roughly 9 hours and 56 minutes, giving it the shortest day among the planets.",
+      "options": [
+        { "text": "Mars", "correct": false },
+        { "text": "Jupiter", "correct": true },
+        { "text": "Earth", "correct": false },
+        { "text": "Saturn", "correct": false }
+      ]
+    },
+    {
+      "questionText": "What is the name of the point in an orbit where an object is closest to the Sun?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Perihelion is the point in an orbit where an object is closest to the Sun; aphelion is the farthest point.",
+      "options": [
+        { "text": "Aphelion", "correct": false },
+        { "text": "Perihelion", "correct": true },
+        { "text": "Perigee", "correct": false },
+        { "text": "Apogee", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which planet has the largest moon in the Solar System?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Jupiter's moon Ganymede is the largest natural satellite in the Solar System, even larger than the planet Mercury in diameter.",
+      "options": [
+        { "text": "Saturn", "correct": false },
+        { "text": "Jupiter", "correct": true },
+        { "text": "Neptune", "correct": false },
+        { "text": "Uranus", "correct": false }
+      ]
+    },
+    {
+      "questionText": "What phenomenon occurs when a massive object bends the path of light from a more distant object due to gravity?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Gravitational lensing occurs when the gravity of a massive object curves spacetime and bends light from a background source.",
+      "options": [
+        { "text": "Solar wind", "correct": false },
+        { "text": "Redshift", "correct": false },
+        { "text": "Gravitational lensing", "correct": true },
+        { "text": "Nuclear fusion", "correct": false }
+      ]
+    },
+    {
       "questionText": "The Sun is a planet.",
       "type": "TRUE_FALSE",
       "explanation": "The Sun is a star, not a planet.",

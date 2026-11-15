@@ -622,6 +622,72 @@
       ]
     },
     {
+      "questionText": "Which month follows Ramadan in the Islamic lunar calendar?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Shawwal is the tenth month of the Islamic lunar calendar and follows Ramadan.",
+      "options": [
+        { "text": "Rajab", "correct": false },
+        { "text": "Dhul-Qadah", "correct": false },
+        { "text": "Shawwal", "correct": true },
+        { "text": "Muharram", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which angel is traditionally identified as the angel responsible for blowing the Trumpet on the Day of Judgment?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Israfil is identified in Islamic teachings as the angel who will blow the Trumpet.",
+      "options": [
+        { "text": "Jibril", "correct": false },
+        { "text": "Mikail", "correct": false },
+        { "text": "Israfil", "correct": true },
+        { "text": "Malik", "correct": false }
+      ]
+    },
+    {
+      "questionText": "What is the term for the migration of Prophet Muhammad ﷺ and the Muslims from Makkah to Madinah?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The Hijrah refers to the migration from Makkah to Madinah in 622 CE, marking the beginning of the Islamic Hijri calendar era.",
+      "options": [
+        { "text": "Isra", "correct": false },
+        { "text": "Mi'raj", "correct": false },
+        { "text": "Hijrah", "correct": true },
+        { "text": "Bay'ah", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which prayer is performed when Muslims seek guidance from Allah about a decision?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Salat al-Istikharah is a prayer in which a Muslim asks Allah to guide them towards what is best when making a decision.",
+      "options": [
+        { "text": "Salat al-Janazah", "correct": false },
+        { "text": "Salat al-Istikharah", "correct": true },
+        { "text": "Salat al-Maghfirah", "correct": false },
+        { "text": "Salat al-Tasbih", "correct": false }
+      ]
+    },
+    {
+      "questionText": "What is the term for the voluntary charity that continues to benefit people after the giver's death?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Sadaqah Jariyah is ongoing charity, such as establishing a water source or building a beneficial facility, whose benefits continue over time.",
+      "options": [
+        { "text": "Zakat al-Fitr", "correct": false },
+        { "text": "Sadaqah Jariyah", "correct": true },
+        { "text": "Kaffarah", "correct": false },
+        { "text": "Nadhr", "correct": false }
+      ]
+    },
+    {
+      "questionText": "What is the name of the pilgrimage performed outside the specific days of Hajj and which can be undertaken throughout the year?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Umrah is the lesser pilgrimage and may be performed at various times of the year, unlike Hajj, which has fixed dates.",
+      "options": [
+        { "text": "I'tikaf", "correct": false },
+        { "text": "Umrah", "correct": true },
+        { "text": "Tawaf al-Wada", "correct": false },
+        { "text": "Rami", "correct": false }
+      ]
+    },
+    {
       "questionText": "Islam has five pillars.",
       "type": "TRUE_FALSE",
       "explanation": "Prophet Muhammad described five pillars.",

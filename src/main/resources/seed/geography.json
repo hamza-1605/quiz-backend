@@ -626,6 +626,61 @@
       ]
     },
     {
+      "questionText": "Which strait is a waterway between the Persian Gulf and the Gulf of Oman?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "On the north coast lies Iran, and on the south coast lies the Musandam Peninsula under the Musandam Governorate of Oman, with a portion of the southwest of the peninsula under the United Arab Emirates.",
+      "options": [
+        { "text": "Strait of Gibraltar", "correct": false },
+        { "text": "Bering Strait", "correct": false },
+        { "text": "Bosporus Strait", "correct": false },
+        { "text": "Strait of Hormuz", "correct": true }
+      ]
+    },
+    {
+      "questionText": "Which African country contains the largest portion of the Sahara Desert?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Algeria contains the largest share of the Sahara Desert among African countries.",
+      "options": [
+        { "text": "Egypt", "correct": false },
+        { "text": "Libya", "correct": false },
+        { "text": "Algeria", "correct": true },
+        { "text": "Chad", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which mountain range traditionally forms part of the boundary between Europe and Asia?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The Ural Mountains are commonly considered part of the conventional boundary between Europe and Asia.",
+      "options": [
+        { "text": "Alps", "correct": false },
+        { "text": "Andes", "correct": false },
+        { "text": "Ural Mountains", "correct": true },
+        { "text": "Himalayas", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which country has the longest coastline in the world?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Canada has the world's longest coastline, extending along the Atlantic, Pacific and Arctic oceans.",
+      "options": [
+        { "text": "Russia", "correct": false },
+        { "text": "Australia", "correct": false },
+        { "text": "Canada", "correct": true },
+        { "text": "Indonesia", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which city was formerly known as Yathrib?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Madinah was formerly known as Yathrib.",
+      "options": [
+        { "text": "Makkah", "correct": false },
+        { "text": "Yokohama", "correct": false },
+        { "text": "Madinah", "correct": true },
+        { "text": "Multan", "correct": false }
+      ]
+    },
+    {
       "questionText": "Which country is also a continent?",
       "type": "MULTIPLE_CHOICE",
       "explanation": "Australia is both a country and a continent.",

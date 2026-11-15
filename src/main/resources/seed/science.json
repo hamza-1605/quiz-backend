@@ -335,6 +335,39 @@
         ]
     },
     {
+      "questionText": "Which subatomic particle is responsible for carrying the electromagnetic force?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The photon is the elementary particle associated with the electromagnetic force.",
+      "options": [
+        { "text": "Electron", "correct": false },
+        { "text": "Proton", "correct": false },
+        { "text": "Photon", "correct": true },
+        { "text": "Neutron", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Who proposed the three laws of motion?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Isaac Newton proposed the three laws of motion.",
+      "options": [
+        { "text": "Galileo Galilei", "correct": false },
+        { "text": "Isaac Newton", "correct": true },
+        { "text": "Albert Einstein", "correct": false },
+        { "text": "Neil Bohr", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which blood component is primarily responsible for initiating clot formation?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Platelets gather at damaged blood vessels and help form a platelet plug, initiating the clotting process.",
+      "options": [
+        { "text": "Red blood cells", "correct": false },
+        { "text": "White blood cells", "correct": false },
+        { "text": "Platelets", "correct": true },
+        { "text": "Plasma proteins only", "correct": false }
+      ]
+    },
+    {
       "questionText": "All acids contain oxygen.",
       "type": "TRUE_FALSE",
       "explanation": "Hydrochloric acid (HCl) is an acid that contains no oxygen.",

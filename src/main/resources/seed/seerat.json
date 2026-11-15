@@ -603,6 +603,50 @@
       ]
     },
     {
+      "questionText": "At what age did Prophet Muhammad ﷺ receive the first revelation?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The first revelation came to Prophet Muhammad ﷺ when he was 40 years old, while he was in the Cave of Hira.",
+      "options": [
+        { "text": "35 years", "correct": false },
+        { "text": "38 years", "correct": false },
+        { "text": "40 years", "correct": true },
+        { "text": "45 years", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Who was the first person to accept Islam among women?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Khadijah bint Khuwaylid رضي الله عنها was the first person to believe in and support the Prophet ﷺ after the first revelation.",
+      "options": [
+        { "text": "Aisha", "correct": false },
+        { "text": "Fatimah", "correct": false },
+        { "text": "Khadijah", "correct": true },
+        { "text": "Hafsah", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which event took place in the tenth year after Hijrah and is known as the Prophet's final pilgrimage?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The Farewell Pilgrimage (Hajjat al-Wada) took place in 10 AH, during which the Prophet ﷺ delivered his famous sermon.",
+      "options": [
+        { "text": "Umrah al-Qada", "correct": false },
+        { "text": "Hajjat al-Wada", "correct": true },
+        { "text": "The First Pledge of Aqabah", "correct": false },
+        { "text": "The Conquest of Makkah", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which companion of the Prophet ﷺ was known for his Athaan (Call to prayer)?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Bilal ibn Rabah رضي الله عنه was the Mua'zzin who used his beautiful voice for the call of prayer.",
+      "options": [
+        { "text": "Abdullah ibn Rawahah رضي الله عنه", "correct": false },
+        { "text": "Bilal ibn Rabah رضي الله عنه", "correct": true },
+        { "text": "Ka'b ibn Malik رضي الله عنه", "correct": false },
+        { "text": "Zayd ibn Harithah رضي الله عنه", "correct": false }
+      ]
+    },
+    {
       "questionText": "Prophet Muhammad belonged to Quraysh.",
       "type": "TRUE_FALSE",
       "explanation": "He belonged to Quraysh, from Banu Hashim.",

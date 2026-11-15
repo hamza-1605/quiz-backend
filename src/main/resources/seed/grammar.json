@@ -465,6 +465,72 @@
       ]
     },
     {
+      "questionText": "Which sentence uses the subjunctive mood correctly? (express hypothetical scenarios)",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "In formal English, the subjunctive 'were' is used in hypothetical or contrary-to-fact conditions, as in 'If I were you'.",
+      "options": [
+        { "text": "If I was you, I would accept.", "correct": false },
+        { "text": "If I were you, I would accept.", "correct": true },
+        { "text": "If I am you, I would accept.", "correct": false },
+        { "text": "If I be you, I would accept.", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which sentence demonstrates correct subject-verb agreement?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The subject is 'quality', which is singular. The intervening phrase 'of the apples' does not change the subject's number.",
+      "options": [
+        { "text": "The quality of the apples are excellent.", "correct": false },
+        { "text": "The quality of the apples is excellent.", "correct": true },
+        { "text": "The quality of the apples were excellent.", "correct": false },
+        { "text": "The quality of the apples have been excellent.", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which sentence uses a restrictive relative clause correctly?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "A restrictive relative clause identifies which person or thing is meant and is not set off by commas.",
+      "options": [
+        { "text": "The students, who studied hard passed the exam.", "correct": false },
+        { "text": "The students who studied hard passed the exam.", "correct": true },
+        { "text": "The students who studied hard, passed the exam.", "correct": false },
+        { "text": "The students, who studied hard, passed the exam.", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which sentence correctly uses the past perfect tense?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The past perfect 'had left' describes an action completed before another past action, 'arrived'.",
+      "options": [
+        { "text": "The train left before we had arrived.", "correct": false },
+        { "text": "The train had left before we arrived.", "correct": true },
+        { "text": "The train has left before we arrived.", "correct": false },
+        { "text": "The train was leave before we arrived.", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Choose the sentence with the correct use of a semicolon.",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "A semicolon can connect two closely related independent clauses without a coordinating conjunction.",
+      "options": [
+        { "text": "I wanted to travel; because I had no money.", "correct": false },
+        { "text": "The weather was cold; we stayed indoors.", "correct": true },
+        { "text": "She bought; a book and a pen.", "correct": false },
+        { "text": "Although it rained; we went outside.", "correct": false }
+      ]
+    },
+    {
+      "questionText": "In the sentence 'The book was written by the student', which voice is used?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The sentence is in the passive voice because the subject receives the action rather than performing it.",
+      "options": [
+        { "text": "Active voice", "correct": false },
+        { "text": "Passive voice", "correct": true },
+        { "text": "My mood", "correct": false },
+        { "text": "Subjunctive mood", "correct": false }
+      ]
+    },
+    {
       "questionText": "A proper noun begins with a capital letter.",
       "type": "TRUE_FALSE",
       "explanation": "Proper nouns name specific people, places, or things and begin with capitals.",

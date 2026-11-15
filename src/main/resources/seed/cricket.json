@@ -405,8 +405,8 @@
       "type": "MULTIPLE_CHOICE",
       "explanation": "If a delivery hits the stumps and does not dislodges the bails, the batsman is not out.",
       "options": [
-        { "text": "The batsman is not out", "correct": false },
-        { "text": "The batsman is out", "correct": true },
+        { "text": "The batsman is not out", "correct": true },
+        { "text": "The batsman is out", "correct": false },
         { "text": "The delivery is called dead", "correct": false },
         { "text": "The batsman is retired", "correct": false }
       ]
@@ -508,6 +508,39 @@
         { "text": "The umpire gives the bowler a warning to the bowler", "correct": true },
         { "text": "Nothing happens", "correct": false },
         { "text": "Wide ball called", "correct": false }
+      ]
+    },
+    {
+      "questionText": "In a standard Test match, what is the maximum number of overs a team can bowl in a single day of play under normal playing conditions?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The scheduled minimum is generally 90 overs per day, although playing conditions, interruptions and the match's final hour can affect the actual number bowled.",
+      "options": [
+        { "text": "75", "correct": false },
+        { "text": "50", "correct": false },
+        { "text": "90", "correct": true },
+        { "text": "100", "correct": false }
+      ]
+    },
+    {
+      "questionText": "What is the name of the delivery that pitches outside leg stump and turns further away from a right-handed batter?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "A leg-break is delivered by a right-arm leg-spinner and generally turns from leg side towards off side for a right-handed batter.",
+      "options": [
+        { "text": "Off-break", "correct": false },
+        { "text": "Leg-break", "correct": true },
+        { "text": "Arm ball", "correct": false },
+        { "text": "Googly", "correct": false }
+      ]
+    },
+    {
+      "questionText": "What does the cricket term 'follow-on' mean in a Test match?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The follow-on allows the team batting first to require the opposing team to bat again immediately if it trails by the required number of runs after the first innings.",
+      "options": [
+        { "text": "The second innings begins immediately after a wicket", "correct": false },
+        { "text": "The trailing team is required to bat again immediately", "correct": true },
+        { "text": "A team loses its right to declare", "correct": false },
+        { "text": "The match is shortened due to rain", "correct": false }
       ]
     },
     {

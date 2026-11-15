@@ -191,7 +191,7 @@
     {
       "questionText": "What is the largest animal on Earth?",
       "type": "MULTIPLE_CHOICE",
-      "explanation": "The blue whale is the largest known animal.",
+      "explanation": "Although the African Elephant is the largest 'land' animal, the blue whale is the largest animal overall.",
       "options": [
         {
           "text": "Blue whale",
@@ -485,6 +485,105 @@
           "text": "Dolphin",
           "correct": false
         }
+      ]
+    },
+    {
+      "questionText": "Which animal has the strongest bite force among living mammals, relative to its body size?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The Tasmanian devil has an exceptionally powerful bite relative to its body size, helping it crush bones.",
+      "options": [
+        { "text": "Tasmanian devil", "correct": true },
+        { "text": "Spotted hyena", "correct": false },
+        { "text": "Wolverine", "correct": false },
+        { "text": "Honey badger", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which animal has blue blood because its blood uses a copper-based oxygen-carrying molecule?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Horseshoe crabs use hemocyanin, a copper-containing molecule, to transport oxygen, giving their blood a blue appearance.",
+      "options": [
+        { "text": "Manta ray", "correct": false },
+        { "text": "Horseshoe crab", "correct": true },
+        { "text": "Sea turtle", "correct": false },
+        { "text": "Seahorse", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which animal can regenerate an entire lost limb and, in some species, parts of its heart and brain?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Axolotls are salamanders famous for regenerating limbs and repairing several types of tissue.",
+      "options": [
+        { "text": "Axolotl", "correct": true },
+        { "text": "Iguana", "correct": false },
+        { "text": "Komodo dragon", "correct": false },
+        { "text": "Chameleon", "correct": false }
+      ]
+    },
+    {
+      "questionText": "What is the primary function of a narwhal's long tusk?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The narwhal's tusk is an enlarged tooth with sensory capabilities and is also used in social interactions.",
+      "options": [
+        { "text": "Breaking through thick ice", "correct": false },
+        { "text": "Stunning prey", "correct": false },
+        { "text": "Sensing environmental changes and social interactions", "correct": true },
+        { "text": "Filtering food from water", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which bird is capable of flying backwards for sustained periods?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Hummingbirds can fly backwards because of the unusual flexibility and rotation of their wings.",
+      "options": [
+        { "text": "Kingfisher", "correct": false },
+        { "text": "Hummingbird", "correct": true },
+        { "text": "Swift", "correct": false },
+        { "text": "Woodpecker", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which animal has fingerprints so similar to human fingerprints that they can be difficult to distinguish?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Koalas have fingerprints with patterns remarkably similar to human fingerprints.",
+      "options": [
+        { "text": "Gorilla", "correct": false },
+        { "text": "Koala", "correct": true },
+        { "text": "Sloth", "correct": false },
+        { "text": "Orangutan", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which marine animal has three hearts?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "An octopus has two hearts that pump blood to the gills and one that pumps it to the rest of the body.",
+      "options": [
+        { "text": "Dolphin", "correct": false },
+        { "text": "Octopus", "correct": true },
+        { "text": "Jellyfish", "correct": false },
+        { "text": "Sea star", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which animal uses echolocation to navigate and hunt, but is not a bat?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Toothed whales, including dolphins, use echolocation by producing sounds and interpreting returning echoes.",
+      "options": [
+        { "text": "Dolphin", "correct": true },
+        { "text": "Manatee", "correct": false },
+        { "text": "Sea lion", "correct": false },
+        { "text": "Walrus", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which of these animals is a monotreme, meaning it is a mammal that lays eggs?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The platypus is a monotreme. Along with echidnas, it is one of the few living egg-laying mammals.",
+      "options": [
+        { "text": "Meerkat", "correct": false },
+        { "text": "Platypus", "correct": true },
+        { "text": "Armadillo", "correct": false },
+        { "text": "Flying squirrel", "correct": false }
       ]
     },
     {

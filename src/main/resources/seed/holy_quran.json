@@ -76,7 +76,7 @@
     {
       "questionText": "How many Surahs has the fewest number of verses?",
       "type": "MULTIPLE_CHOICE",
-      "explanation": "Four Surahs have 3 verses; Al-Kawthar, Al-Ikhlas, An-Nasr & Al-Asr.",
+      "explanation": "Three Surahs have 3 verses; Al-Kawthar, An-Nasr & Al-Asr.",
       "options": [
         {
           "text": "One",
@@ -84,7 +84,7 @@
         },
         {
           "text": "Four",
-          "correct": true
+          "correct": false
         },
         {
           "text": "Two",
@@ -92,7 +92,7 @@
         },
         {
           "text": "Three",
-          "correct": false
+          "correct": true
         }
       ]
     },
@@ -606,6 +606,83 @@
         { "text": "Prophet Musa (عليه السلام)", "correct": true },
         { "text": "Prophet Yusuf (عليه السلام)", "correct": false },
         { "text": "Prophet Yahya (عليه السلام)", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which two Surahs are commonly known together as Al-Muawwidha-tayn?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Al-Falaq and An-Nas are together known as Al-Mu'awwidhatayn, the two chapters of seeking refuge in Allah.",
+      "options": [
+        { "text": "Al-Ikhlas and Al-Kafirun", "correct": false },
+        { "text": "Al-Falaq and An-Nas", "correct": true },
+        { "text": "Al-Fil and Quraysh", "correct": false },
+        { "text": "Al-Asr and Al-Kawthar", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which Surah mentions the incident of the slander (Al-Ifk) against Aisha رضي الله عنها?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The verses concerning the incident of Al-Ifk appear in Surah An-Nur, particularly verses 11–20.",
+      "options": [
+        { "text": "Surah Al-Ahzab", "correct": false },
+        { "text": "Surah An-Nur", "correct": true },
+        { "text": "Surah Al-Hujurat", "correct": false },
+        { "text": "Surah At-Tahrim", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which Surah describes the events surrounding the Battle of Badr?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Surah Al-Anfal discusses the Battle of Badr, including its lessons, the distribution of war gains and the believers' conduct.",
+      "options": [
+        { "text": "Al-Anfal", "correct": true },
+        { "text": "Al-Fath", "correct": false },
+        { "text": "At-Ahzaab", "correct": false },
+        { "text": "Al-Hashr", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which Surah contains the account of the People of the Cave (Ashab al-Kahf)?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "The account of the young believers who sought refuge in a cave is narrated in Surah Al-Kahf, verses 9–26.",
+      "options": [
+        { "text": "Surah Maryam", "correct": false },
+        { "text": "Surah Al-Kahf", "correct": true },
+        { "text": "Surah Al-Anbiya", "correct": false },
+        { "text": "Surah Al-Mulk", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which Surah contains the command to lower the gaze and guard one's chastity?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Surah An-Nur, verses 30–31, instruct believing men and women to lower their gaze and guard their chastity.",
+      "options": [
+        { "text": "Surah Al-Ahzab", "correct": false },
+        { "text": "Surah An-Nur", "correct": true },
+        { "text": "Surah Al-Mumtahanah", "correct": false },
+        { "text": "Surah Al-Hujurat", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which Prophet is mentioned first in the Quran?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "Prophet Adam is the first prophet mentioned in the Quran in Surah Al-Baqarah (2:31).",
+      "options": [
+        { "text": "Prophet Adam", "correct": true },
+        { "text": "Prophet Nuh", "correct": false },
+        { "text": "Prophet Musa", "correct": false },
+        { "text": "Prophet Muhammad", "correct": false }
+      ]
+    },
+    {
+      "questionText": "Which prophet was Prophet Muhammad ﷺ instructed NOT to be like?",
+      "type": "MULTIPLE_CHOICE",
+      "explanation": "In Surah Al-Qalam, verse 48, Allah instructs Prophet Muhammad ﷺ to remain patient and not be like Sahib-al-Huut (the companion of the fish), referring to Prophet Yunus (AS).",
+      "options": [
+        { "text": "Prophet Yunus", "correct": true },
+        { "text": "Prophet Ya'qoob", "correct": false },
+        { "text": "Prophet Yusuf", "correct": false },
+        { "text": "Prophet Yahya", "correct": false }
       ]
     },
     {
