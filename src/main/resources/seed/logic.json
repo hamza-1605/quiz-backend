@@ -431,7 +431,7 @@
                 ]
             },
             {
-                "questionText": "What is the output of the following expression when A = TRUE, B = TRUE, and C = TRUE?\\n\\n(A OR B) AND (NOT C)",
+                "questionText": "What is the output of the following expression when A = TRUE, B = TRUE, and C = TRUE?  (A OR B) AND (NOT C)",
                 "type": "TRUE_FALSE",
                 "explanation": "A AND B evaluates to TRUE. NOT C evaluates to FALSE. TRUE AND FALSE gives FALSE.",
                 "options": [
