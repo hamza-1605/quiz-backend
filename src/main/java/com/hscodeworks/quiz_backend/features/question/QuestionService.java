@@ -151,7 +151,7 @@ public class QuestionService {
     public QuestionResponse replaceImage(Long id, MultipartFile file) {
         Question question = findOrThrow(id);
 
-        StoredImage newImage = imageStorageService.upload( file, "quiz-app/questions/" + folderFor(question.getCategory().getName()) );
+        StoredImage newImage = imageStorageService.upload( file, folderFor(question.getCategory().getName()) );
         imageStorageService.deleteIfRolledBack( newImage.publicId() );
         imageStorageService.deleteAfterCommit( question.getImagePublicId() );
 
