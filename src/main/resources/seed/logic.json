@@ -367,7 +367,7 @@
                 ]
             },
             {
-                "questionText": "Abdul Wahab, Shehrooz, and Hamza each own a different pet: a cat, a chicken, and a parrot. Abdul Wahab does not own the cat or the dog. Shehrooz does not own the cat. Which pet does Hamza own?",
+                "questionText": "Abdul Wahab, Shehrooz, and Hamza each own a different pet: a cat, a chicken, and a parrot. Abdul Wahab does not own the cat or the chicken. Shehrooz does not own the cat. Which pet does Hamza own?",
                 "type": "MULTIPLE_CHOICE",
                 "explanation": "Abdul Wahab must own the parrot. Shehrooz cannot own the cat, so he owns the chicken. The remaining pet, the cat, belongs to Hamza.",
                 "options": [
